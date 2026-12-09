@@ -23,4 +23,13 @@ end
 // assign the data read from the addr
 assign o_rData = mem_reg[addr[$clog2(depth)+1:2]]; 
 
+integer i;
+
+initial begin
+    // set initial values to 0
+    for(i = 0; i < depth; i = i + 1) begin
+        mem_reg[i] = 0;
+    end
+end
+
 endmodule

@@ -24,7 +24,7 @@ wire [31:0] branch_step;
 wire [31:0] out_addr;
 
 //from the instruction memory
-parameter ins_depth = 16;
+parameter ins_depth = 1024;
 wire [31:0] o_inst;
 
 //from immediate generator
